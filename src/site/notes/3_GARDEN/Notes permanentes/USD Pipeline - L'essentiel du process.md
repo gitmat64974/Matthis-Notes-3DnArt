@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:10:04.020+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:16:41.697+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
 ---
 
 # 1. Création d'un asset USD
@@ -42,3 +42,15 @@ A cette étape, on vient assembler plusieurs assets (que ce soit des objets, du 
 #### Le node primitive
 
 ![](https://i.imgur.com/2UNUTHo.png)
+
+On commence avec ce node pour venir préstructurer notre hiérarchie usd. 
+C'est comme si on créée des groupes vides dans MAYA pour anticiper comment on va structurer les choses
+*Tout n'a pas besoin d'être défini à cette étape, mais c'est une bonne pratique de le faire au maximum en amont*
+
+#### Référencer des assets
+
+![Capture d'écran 2026-11-29 223013.png](/img/user/Pi%C3%A8ces%20jointes/Capture%20d'%C3%A9cran%202026-11-29%20223013.png)
+
+Le principe est très simple : on importe un asset (`assetReference`), on le duplique autant de fois qu'on veut (`duplicate`) et on edit le placement de chaque duplication (`edit`)
+Ensuite on vient "merger" ça au reste de la scène (`graftBranches`)
+
