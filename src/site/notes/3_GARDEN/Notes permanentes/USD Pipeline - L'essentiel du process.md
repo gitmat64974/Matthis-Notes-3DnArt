@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:41:44.016+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-30T00:06:43.757+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
 ---
 
 # 1. Création d'un asset USD
@@ -101,4 +101,31 @@ On l'appelle aussi le master lighting : le lighting général qui fonctionne dan
 > 5. Enfin on setup les rendersettings et on sort le shot avec le node `usdrender_rop`
 
 #### Equivalent de l'alembic merge en USD
+
+Imaginons que pour le shot 2, on ait besoin de voir ce personnage marcher : 
+
+![](https://i.imgur.com/RDxYSwl.png)
+
+Je vais d'abord importer l'asset usd du personnage, puis son animation sortie en USD depuis maya : 
+
+*Prérequis très important : il faut que la géométrie de l'asset et la géométrie animée soient exactement les mêmes, avec le même naming etc*
+
+![](https://i.imgur.com/lr8ZpBI.png)
+
+Dans le viewport, les deux se superposent pour l'instant et c'est normal
+
+> [!info]+ Le principe
+> Ce qu'il va falloir faire, c'est overrider la géométrie de l'asset usd avec celle de l'animation. Pour faire cela, il faut mettre la géo animée exactement au même endroit que la géo de l'asset dans la hiérarchie. Comme les deux ont exactement le même name, la géo animée va écraser (Procéduralement !) la géo statique
+
+Concrètement comment faire : 
+Primitive path du node reference : donner exactement le même path que l'asset, ici par exemple c'est `/crag/geo`
+
+![](https://i.imgur.com/Vx50Rgf.png)
+
+On a bien donc notre asset animé dans notre shot
+
+
+
+
+
 
