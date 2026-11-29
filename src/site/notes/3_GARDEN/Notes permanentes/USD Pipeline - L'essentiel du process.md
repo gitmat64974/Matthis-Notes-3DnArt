@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:34:33.486+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:41:44.016+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
 ---
 
 # 1. Création d'un asset USD
@@ -65,11 +65,11 @@ Ensuite on vient "**merger**" ça au reste de la scène (`graftBranches`)
 
 On vient simplement exporter en usd le layout. Rien de particulier à faire sur les paramètres d'export, juste à bien setup le chemin
 
-
 > [!warning]+ CHEMIN D'EXPORT DE CETTE ETAPE
 > TAAL/02_PROD/02_USD/SETS/
 
-Pour plus de détails : [[3_GARDEN/Notes permanentes/USD Layers\|USD Layers]]
+
+Attention : si des caméras, des personnages ou des animations ont été importées dans le layout pour des soucis de visualisation, il faut bien penser à les retirer ou à utiliser le layerbreak pour qu'ils ne soient pas pris en compte à l'export
 
 ---
 # 3. Lighting du Layout
@@ -93,11 +93,12 @@ On l'appelle aussi le master lighting : le lighting général qui fonctionne dan
 
 ![Capture d'écran 2026-11-29 224648.png](/img/user/Pi%C3%A8ces%20jointes/Capture%20d'%C3%A9cran%202026-11-29%20224648.png)
 
-Au shot, on va donc venir référencer le layout et le master lighting avec des nodes `Sublayer`. 
+> [!example]+ La construction d'un shot comporte les phases suivantes : 
+> 1. On référence le layout et le master lighting avec des nodes `Sublayer`. 
+> 2. On import tous les éléments externes nécessaires au shot (les FX, CFX, les anims, les persos etc) *Voir plus de détails plus bas*
+> 3. On modifie le layout si besoin (`edit`), et le lighting (ajout de lights, light edit etc)
+> 4. Ensuite on setup la caméra du shot. *Pour importer une caméra externe, comme une caméra usd depuis MAYA : [[3_GARDEN/Notes permanentes/Importer une caméra - Houdini\|Importer une caméra - Houdini]]*
+> 5. Enfin on setup les rendersettings et on sort le shot avec le node `usdrender_rop`
 
-Ensuite on setup la caméra du shot et les rendersettings
-*Pour importer une caméra externe, comme une caméra usd depuis MAYA : [[3_GARDEN/Notes permanentes/Importer une caméra - Houdini\|Importer une caméra - Houdini]]*
+#### Equivalent de l'alembic merge en USD
 
-Le node `usdrender_rop` permet de venir rendre nos EXR, en se basant sur les rendersettings définis juste avant
-
-*Pour plus de détails, voir la section rendering du MOC [[3_GARDEN/MOCs/SOLARIS\|SOLARIS]]*
