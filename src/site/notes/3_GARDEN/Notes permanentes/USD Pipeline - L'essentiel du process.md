@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:17:50.720+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-29T22:49:35.416+01:00","mtime":"2026-11-29T23:29:11.665+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://i.imgur.com/3k4TDUs.jpeg"}}
 ---
 
 # 1. Création d'un asset USD
@@ -54,11 +54,42 @@ C'est comme si on créée des groupes vides dans MAYA pour anticiper comment on 
 
 ![Capture d'écran 2026-11-29 223013.png](/img/user/Pi%C3%A8ces%20jointes/Capture%20d'%C3%A9cran%202026-11-29%20223013.png)
 
-Le principe est très simple : on importe un asset (`assetReference`), on le duplique autant de fois qu'on veut (`duplicate`) et on edit le placement de chaque duplication (`edit`)
-Ensuite on vient "merger" ça au reste de la scène (`graftBranches`)
+Le principe est très simple : 
+On **importe** un asset (`assetReference`), on le **duplique** autant de fois qu'on veut (`duplicate`) et on **edit** le placement de chaque duplication (`edit`)
+Ensuite on vient "**merger**" ça au reste de la scène (`graftBranches`)
 
 #### Exporter le layout
 
 
 ![](https://i.imgur.com/p80K3Cs.png)
+
+On vient simplement exporter en usd le layout. Rien de particulier à faire sur les paramètres d'export, juste à bien setup le chemin
+
+
+> [!warning]+ CHEMIN D'EXPORT DE CETTE ETAPE
+> TAAL/02_PROD/02_USD/SETS/
+
+Pour plus de détails : [[3_GARDEN/Notes permanentes/USD Layers\|USD Layers]]
+
+---
+# 3. Lighting du Layout
+
+On l'appelle aussi le master lighting : le lighting général qui fonctionne dans toute la séquence où ce layout est utilisé. Il sert de base et sera finalisé au shot plus tard
+
+![Capture d'écran 2026-11-29 223907.png](/img/user/Pi%C3%A8ces%20jointes/Capture%20d'%C3%A9cran%202026-11-29%20223907.png)
+
+1. On référence le layout avec le node sublayer
+2. Layer break : Permet de dire à l'usd ROP de ne pas prendre ce qu'il y a au dessus du layer break. Sinon, le layout sera automatiquement référencé dans le fichier de lighting, ce que nous ne voulons pas pour garder la portabilité et la flexibilité du master lighting.
+3. On créée nos lights puis on les export comme précédemment
+
+
+> [!warning]+ CHEMIN D'EXPORT DE CETTE ETAPE
+> TAAL/02_PROD/02_USD/SETS/
+
+# 4. Construction des shots
+
+*Cette section sert à montrer le principe de la construction des shots. Elle n'est pas à prendre dans l'absolue car nous utiliserons plutôt le shot builder*
+
+
+
 
