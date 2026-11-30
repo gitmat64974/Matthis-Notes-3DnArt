@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/HDA/","tags":["note_permanente"],"ctime":"2026-03-22T12:15:22.306+01:00","mtime":"2026-11-26T00:41:09.245+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/HOUDINI]]"],"source":["[[3_GARDEN/Notes littéraires/4e cours CFX]]"],"Projets":null,"tags":["note_permanente"],"creation date":202511071715,"aliases":null}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/HDA/","tags":["note_permanente"],"ctime":"2026-03-22T12:15:22.306+01:00","mtime":"2026-11-28T01:26:23.591+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/HOUDINI]]"],"source":["[[3_GARDEN/Notes littéraires/4e cours CFX]]"],"Projets":null,"tags":["note_permanente"],"creation date":202511071715,"aliases":null}}
 ---
 
 ## La note 
@@ -91,6 +91,11 @@ node = kwargs["node"]
 color = hou.Color((0.6, 0.3, 0.7))  # Valeurs RGB entre 0.0 et 1.0
 node.setColor(color)
 ```
+
+---
+
+Certains nodes doivent rester éditables dynamiquement pour être utilisables dans un hda, sinon ils sont vérouillés et leur action et vérouillée également. 
+Pour ce faire : *déclarer le node comme **Editable Node** dans les propriétés du HDA (type properties -> node -> Editable Nodes*)
 
 ## Références
 

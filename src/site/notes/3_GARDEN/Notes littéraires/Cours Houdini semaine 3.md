@@ -288,7 +288,7 @@ Thumbnail : permet de générer une image thumbnail de présentation de l'asset 
 > - Le pig_head.usd vient charger le payload.usd
 > - Le payload.usd vient charger ensuite le geo.usd et mtl.usd
 
-*A noter qu'on peut rentrer dans le component output pour mettre des nodes spéciaux de traitement comme un rendergeometrysettings pour gérer la subdivision au rendu par exemple*
+*A noter qu'on peut rentrer dans le component output pour mettre des nodes spéciaux de traitement comme un rendergeometrysettings ou un mesh edit pour gérer la subdivision au rendu par exemple*
 
 ---
 

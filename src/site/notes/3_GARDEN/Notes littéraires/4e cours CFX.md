@@ -101,6 +101,11 @@ color = hou.Color((0.6, 0.3, 0.7))  # Valeurs RGB entre 0.0 et 1.0
 node.setColor(color)
 ```
 
+---
+
+Certains nodes doivent rester éditables dynamiquement pour être utilisables dans un hda, sinon ils sont vérouillés et leur action et vérouillée également. 
+Pour ce faire : *déclarer le node comme **Editable Node** dans les propriétés du HDA (type properties -> node -> Editable Nodes*)
+
 
 </div></div>
  

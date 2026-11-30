@@ -82,7 +82,7 @@ Le setup de [[3_GARDEN/Notes permanentes/Crowd\|crowd]] de base complet est déc
 #### Agent
 
 C'est la base du système de crowd de Houdini
-Un agent est une entité qui peut contenir un personnage, une geo etc mais qui est traitée comme un seul point, comme une particule, et spécialement setupé pour le système de crowd.
+Un agent est une entité qui peut contenir un personnage, une geo etc mais qui est traitée comme un seul point, comme une particule, et spécialement setup pour le système de crowd.
 
 ---
 
@@ -183,7 +183,6 @@ Permet de trigger un attribute en fonction d'une collision à un objet
 Crowd motion path evaluate : viens "bake" les actions du motion path
 
 #### Agent terrain adaptation
-
 
 Node permettant de faire suivre les agents au terrain (adapter les pieds automatiquement etc)
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/MOCs/RIG HOUDINI/","tags":["MOC"],"ctime":"2026-09-28T09:15:41.405+02:00","mtime":"2026-11-26T22:45:33.910+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/HOUDINI]]","[[3_GARDEN/MOCs/RIG]]"],"source":["Houdini doc"],"tags":["MOC"],"creation date":"2026-09-26","aliases":null}}
+{"dg-publish":true,"permalink":"/3_GARDEN/MOCs/RIG HOUDINI/","tags":["MOC"],"ctime":"2026-09-28T09:15:41.405+02:00","mtime":"2026-11-28T17:27:08.287+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/HOUDINI]]","[[3_GARDEN/MOCs/RIG]]"],"source":["Houdini doc"],"tags":["MOC"],"creation date":"2026-09-26","aliases":null}}
 ---
 
 
@@ -66,6 +66,7 @@ Voir [[3_GARDEN/MOCs/RIG\|RIG]] (plus axé Rig Maya bien sur)
 [[3_GARDEN/Notes permanentes/KineFX\|KineFX]] : le système de joints et de skinning de Houdini
 - [[3_GARDEN/Notes permanentes/Skeleton KineFX\|Skeleton KineFX]] : Comment créer facilement et puissamment des skeleton complets avec KineFX
 - [[3_GARDEN/Notes permanentes/Skinning KineFX\|Skinning KineFX]] : Comment skinner une géo avec son skeleton dans Houdini
+	- [[3_GARDEN/Notes permanentes/Skinner un oeil\|Skinner un oeil]]
 
 
 [[3_GARDEN/Notes permanentes/KineFX x Simulations\|KineFX x Simulations]] : Cas intéressants d'utilisation de KineFX avec des simulations 
