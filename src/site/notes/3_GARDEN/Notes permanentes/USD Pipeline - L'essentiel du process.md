@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-30T08:25:05.928+01:00","mtime":"2026-11-30T08:32:40.819+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://images.unsplash.com/photo-1597423244036-ef5020e83f3c?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/USD Pipeline - L'essentiel du process/","tags":["note_permanente"],"ctime":"2026-11-30T08:25:05.928+01:00","mtime":"2026-11-30T09:18:29.072+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/USD]]"],"source":null,"Projets":["[[1_PROJETS/FFE/Projet FFE - Le Sitariste]]"],"tags":["note_permanente"],"creation date":"2026-11-29","aliases":null,"banner":"https://images.unsplash.com/photo-1597423244036-ef5020e83f3c?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"}}
 ---
 
 # 1. Création d'un asset USD
@@ -34,7 +34,7 @@ Pour simplifier les choses, vous pouvez utiliser le node ``Asset Geo Preparation
 ---
 
 > [!warning]+ CHEMIN D'EXPORT DE CETTE ETAPE
-> TAAL/02_PROD/02_USD/ASSETS/
+> TAAL/02_PROD/02_USD/assets/
 
 ---
 
@@ -66,7 +66,7 @@ Ensuite on vient "**merger**" ça au reste de la scène (`graftBranches`)
 On vient simplement exporter en usd le layout. Rien de particulier à faire sur les paramètres d'export, juste à bien setup le chemin
 
 > [!warning]+ CHEMIN D'EXPORT DE CETTE ETAPE
-> TAAL/02_PROD/02_USD/SETS/
+> TAAL/02_PROD/02_USD/sets/
 
 
 Attention : si des caméras, des personnages ou des animations ont été importées dans le layout pour des soucis de visualisation, il faut bien penser à les retirer ou à utiliser le layerbreak pour qu'ils ne soient pas pris en compte à l'export
@@ -84,7 +84,7 @@ On l'appelle aussi le master lighting : le lighting général qui fonctionne dan
 
 
 > [!warning]+ CHEMIN D'EXPORT DE CETTE ETAPE
-> TAAL/02_PROD/02_USD/SETS/
+> TAAL/02_PROD/02_USD/sets/
 
 # 4. Construction des shots
 
