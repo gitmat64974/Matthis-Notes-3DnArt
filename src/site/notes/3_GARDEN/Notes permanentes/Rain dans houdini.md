@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/Rain dans houdini/","tags":["note_permanente","en_cours"],"ctime":"2026-03-21T20:44:44.183+01:00","mtime":"2026-11-26T22:14:04.891+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/HOUDINI]]"],"source":["Vidéo yt"],"Projets":null,"tags":["note_permanente","en_cours"],"creation date":"2025-11-21","aliases":["Houdini, pluie","Pluie dans houdini"]}}
+{"dg-publish":true,"permalink":"/3_GARDEN/Notes permanentes/Rain dans houdini/","tags":["note_permanente","en_cours"],"ctime":"2026-03-22T12:15:23.518+01:00","mtime":"2026-11-26T22:14:04.891+01:00","dg-note-properties":{"MOC":["[[3_GARDEN/MOCs/HOUDINI]]"],"source":["Vidéo yt"],"Projets":null,"tags":["note_permanente","en_cours"],"creation date":"2025-11-21","aliases":["Houdini, pluie","Pluie dans houdini"]}}
 ---
 
 ## La note 
